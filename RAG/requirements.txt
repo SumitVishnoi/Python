@@ -1,0 +1,24 @@
+# LangChain and Mistral
+langchain
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+
+# Vector database
+chromadb
+langchain-chroma
+
+# Document loading and processing
+pypdf
+python-docx
+beautifulsoup4
+requests
+
+# Environment and configuration
+python-dotenv
+pydantic
+
+# API backend
+fastapi
+uvicorn[standard]
+python-multipart
